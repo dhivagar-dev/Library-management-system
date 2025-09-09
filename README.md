@@ -46,7 +46,7 @@ npm install
 
 Start the server
 
-node app.js
+node index.js
 
 Open in browser:
 
@@ -67,4 +67,4 @@ Books Table Add Book Form
 ✅ Add search & filter for books
 
 👨‍💻 Author
-dhivagar-dev
+-dhivagar-dev
